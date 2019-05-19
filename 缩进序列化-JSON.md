@@ -27,7 +27,7 @@
     }
 ```
 
-### 当然，缩进符，换行符，分隔符都是可以设置的。
+### 缩进符，换行符，分隔符都是可以设置的。
 
 ```C#
 var jsonFormatter = new JsonFormatter(JsonFormatterOptions.Indented);
