@@ -25,7 +25,8 @@
 ```C#
 // 实例方式用法。
 // 需用启用多个功能请用 按位或 |。
-var jsonFormatter = new JsonFormatter(JsonFormatterOptions.Indented |
+var jsonFormatter = new JsonFormatter(
+    JsonFormatterOptions.Indented |
     JsonFormatterOptions.IgnoreNull);
 
 // 静态方法用法。
