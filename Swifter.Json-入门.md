@@ -16,7 +16,7 @@
     }
 ```
 
-### 注：JsonFormatter 中所有的静态方法和实例方法都是线程安全的。
+# 注：JsonFormatter 中所有的静态方法和实例方法都是线程安全的。
 
 ### Swifter.Json 有一个很重要的配置项：JsonFormatterOptions 枚举。
 ### 此枚举用于 Swifter.Json 启用或关闭某些功能，如：忽略 Null 值，缩进 Json 等。
