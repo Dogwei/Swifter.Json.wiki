@@ -1,5 +1,5 @@
 ### Swifter.Json 提供高性能，高并发，小分配的 Json 解析功能；非常适合服务器。
-### 相比 2.1 MVC 使用的 Newtonsoft.Json 和 3.0 MVC 使用的 System.Text.Json；性能分别快 5x 和 2x。
+### 相比 2.1 MVC 使用的 Newtonsoft.Json 和 3.0 MVC 使用的 System.Text.Json；性能分别快 5x 和 4x。
 
 #### 首先从 Nuget 上引入最新版的 Swifter.Extensions.AspNetCore 包。
 #### 然后在 Startup 中的 ConfigureServices 方法里加入如下代码。
