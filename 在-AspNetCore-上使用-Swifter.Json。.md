@@ -8,7 +8,7 @@
 services.ConfigureJsonFormatter();
 ```
 
-### 以下是一个新建的 .Net Core MVC 模板中的 Startup 文件。
+### 以下是一个新建的 .Net Core 3.0 MVC 模板中的 Startup 文件。
 ### 此文件仅做了将 Swifter.Json 为默认 Json 解析工具的操作。
 
 ```C#
