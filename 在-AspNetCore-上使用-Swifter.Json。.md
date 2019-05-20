@@ -1,15 +1,15 @@
-## Swifter.Json 提供高性能，高并发，小分配的 Json 解析功能；非常适合服务器。
-## 相比 Core 2.1 使用的 Newtonsoft.Json 和 Core 3.0 使用的 System.Text.Json；性能分别快 5x 和 2x。
+### Swifter.Json 提供高性能，高并发，小分配的 Json 解析功能；非常适合服务器。
+### 相比 Core 2.1 使用的 Newtonsoft.Json 和 Core 3.0 使用的 System.Text.Json；性能分别快 5x 和 2x。
 
-### 首先从 Nuget 上引入最新版的 Swifter.Extensions.AspNetCore 包。
-### 然后在 Startup 中的 ConfigureServices 方法里加入如下代码。
+#### 首先从 Nuget 上引入最新版的 Swifter.Extensions.AspNetCore 包。
+#### 然后在 Startup 中的 ConfigureServices 方法里加入如下代码。
 
 ```C#
 services.ConfigureJsonFormatter();
 ```
 
-### 以下是一个新建的 .Net Core 3.0 MVC 模板中的 Startup 文件。
-### 此文件仅做了将 Swifter.Json 为默认 Json 解析工具的操作。
+#### 以下是一个新建的 .Net Core 3.0 MVC 模板中的 Startup 文件。
+#### 此文件仅做了将 Swifter.Json 为默认 Json 解析工具的操作。
 
 ```C#
 using Microsoft.AspNetCore.Builder;
