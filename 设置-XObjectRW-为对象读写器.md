@@ -1,4 +1,4 @@
-```
+```C#
     // XObjectRW 同样支持通过特性定制行为。
     [RWObject(IgnoreCace = RWBoolean.Yes)]
     public class Demo
